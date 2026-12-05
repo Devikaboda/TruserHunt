@@ -1,0 +1,5 @@
+enum EquipmentSlot
+{
+    Armor,
+    Weapon
+}

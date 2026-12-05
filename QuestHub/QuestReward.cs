@@ -1,0 +1,1 @@
+record QuestReward(int Coins, int Experience);
